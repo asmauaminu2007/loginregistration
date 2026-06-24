@@ -9,5 +9,4 @@ public class RegistrationLoginSystemProjectApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(RegistrationLoginSystemProjectApplication.class, args);
 	}
-
 }
