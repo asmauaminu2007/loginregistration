@@ -10,3 +10,4 @@ public class RegistrationLoginSystemProjectApplication {
 		SpringApplication.run(RegistrationLoginSystemProjectApplication.class, args);
 	}
 }
+ 
